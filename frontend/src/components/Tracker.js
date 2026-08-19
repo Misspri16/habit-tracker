@@ -7,7 +7,7 @@ function Tracker({ userId }) {
 
   useEffect(() => {
     const fetchHabits = async () => {
-      const res = await axios.get(`http://localhost:5000/api/habits/user/${userId}`);
+      const res = await axios.get(`https://habit-tracker-backend-rjxc.onrender.com/api/habits/user/${userId}`);
       setHabits(res.data);
     };
     fetchHabits();
@@ -15,7 +15,7 @@ function Tracker({ userId }) {
 
   const markDone = async (habitId) => {
   try {
-    await axios.post('http://localhost:5000/api/logs', {
+    await axios.post('https://habit-tracker-backend-rjxc.onrender.com/api/logs', {
       habitId: habitId,
       date: today,
       status: true

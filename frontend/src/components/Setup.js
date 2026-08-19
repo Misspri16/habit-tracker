@@ -13,12 +13,12 @@ function Setup({ onComplete }) {
 
   const handleSubmit = async () => {
     try {
-      const userRes = await axios.post('http://localhost:5000/api/users', { name });
+      const userRes = await axios.post('https://habit-tracker-backend-rjxc.onrender.com/api/users', { name });
       const userId = userRes.data._id;
 
       for (let habit of habits) {
         if (habit.trim() !== '') {
-          await axios.post('http://localhost:5000/api/habits', {
+          await axios.post('https://habit-tracker-backend-rjxc.onrender.com/api/habits', {
             name: habit,
             userId: userId
           });

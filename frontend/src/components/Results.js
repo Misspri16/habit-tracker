@@ -8,12 +8,12 @@ function Results({ userId }) {
 
   useEffect(() => {
     const fetchData = async () => {
-      const habitsRes = await axios.get(`http://localhost:5000/api/habits/user/${userId}`);
+      const habitsRes = await axios.get(`https://habit-tracker-backend-rjxc.onrender.com/api/habits/user/${userId}`);
       setHabits(habitsRes.data);
 
       const logsData = {};
       for (let habit of habitsRes.data) {
-        const logsRes = await axios.get(`http://localhost:5000/api/logs/habit/${habit._id}`);
+        const logsRes = await axios.get(`https://habit-tracker-backend-rjxc.onrender.com/api/logs/habit/${habit._id}`);
         logsData[habit._id] = logsRes.data;
       }
       setLogsByHabit(logsData);
