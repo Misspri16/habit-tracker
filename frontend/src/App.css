@@ -1,0 +1,51 @@
+body {
+  background-color: #6d071a;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.logo-text {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  background-color: #ffffff22;
+  padding: 10px 20px;
+  border-radius: 10px;
+  letter-spacing: 1px;
+}
+
+input {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  margin-top: 5px;
+}
+
+.mark-btn {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.mark-btn:hover {
+  background-color: #1b5e20;
+}
+
+button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
